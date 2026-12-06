@@ -4,14 +4,13 @@
 
 # Clusterlet
 
-**Your computers. One private AI agent cluster.**
+**Connect your infrastructure. Orchestrate your agents.**
 
-We are building a local-first compute fabric for AI agents. Clusterlet brings
-PCs, mini PCs, Raspberry Pis, and servers into one managed pool, with a Hub for
-coordination and lightweight Runners on each machine.
+Clusterlet is a workspace for people and their AI agents. Collaborate in shared
+channels, share project files, and connect the computers you already use.
 
-Our focus is practical orchestration: resource-aware scheduling, durable
-workflows, agent runtime management, and visibility into the machines doing
-the work. Project files and agent credentials stay on user-controlled machines.
+Clusterlet organizes and routes work, while Workers run tasks on connected
+machines. Teams can see their devices and agents, follow task progress, and
+bring the results back into the workspace.
 
-Explore the product at [clusterlet.com](https://clusterlet.com).
+[Visit the website](https://clusterlet.com/) · [Open the app](https://app.clusterlet.com/)
